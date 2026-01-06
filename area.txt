@@ -1,0 +1,7 @@
+step1: start
+step2: input length and breadth
+step3: area= length*breadth
+step4: perimeter= 2*(length+breadth)
+step5: display area
+step6: display perimeter
+step7: endgcc 
